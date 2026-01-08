@@ -1,0 +1,4 @@
+{
+  "ignore": ["token.json", ".env"],
+  "ext": "js,json"
+}
